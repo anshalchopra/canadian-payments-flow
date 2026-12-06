@@ -1,5 +1,9 @@
 # End-to-end flow
 
-_Purpose: the full tap-to-merchant-credit flow: diagram plus step table._
+## Diagram
 
-_Not started._
+## Step table
+
+| Step | Phase | From | To | Data / message | Fees | Failure / decline points |
+|---|---|---|---|---|---|---|
+| 1 | | | | | | |

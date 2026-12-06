@@ -1,5 +1,8 @@
-# Clearing: Acceptance criteria
+# Acceptance criteria
 
-_Purpose: testable Given/When/Then conditions per story._
+## US-01
 
-_Not started._
+- **AC-01**
+  - Given
+  - When
+  - Then

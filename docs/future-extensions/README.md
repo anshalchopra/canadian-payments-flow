@@ -1,10 +1,10 @@
 # Future extensions
 
-Systems that could be built on top of the core payment flow, once it is solid:
+Systems that could be built on top of the core payment flow.
 
-- Fraud Analytics
-- Product Recommendations
-- Risk
-- AML
-
-_Not started. Each will get its own folder when chosen._
+| Extension | Idea | Status |
+|---|---|---|
+| Fraud Analytics | | |
+| Product Recommendations | | |
+| Risk | | |
+| AML | | |

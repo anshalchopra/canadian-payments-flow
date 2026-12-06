@@ -1,5 +1,9 @@
 # Overview and scope
 
-_Purpose: what this project is, what is in and out of scope._
+## Purpose
 
-_Not started._
+## In scope
+
+## Out of scope
+
+## Assumptions
