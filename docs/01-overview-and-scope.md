@@ -2,7 +2,11 @@
 
 ## Purpose
 
-Understand the Canadian payment flow systems and map parallels to the RTR (Real-Time Rail) system, the new payment flow from Payments Canada that all banks are adopting throughout 2027. Through that comparison, understand what RTR is, its challenges, its opportunities, and more.
+Understand the Canadian payment flow systems and map parallels to the RTR (Real-Time Rail) system. RTR is the new system by Payments Canada that enables these phases to be done in real time, so there are no more delays in transactions. It is account-to-account.
+
+The project is essentially the card flow vs the RTR flow for the same purchase: how the flow has worked up to now, and how it is going to work from 2027 onwards. Both flows will be mapped. Through that comparison, understand what RTR is, its challenges, its opportunities, and more.
+
+A lot will change under RTR, including the stages at which fraud analytics takes place and the amount of data being sent. Fraud is out of scope; this is noted only as context.
 
 ## In scope
 
@@ -30,4 +34,5 @@ None as of now.
 ## Open questions and notes
 
 - Where refunds, reversals and chargebacks live: undecided.
-- RTR: wording "phasing out" and 2027 timeline to be verified by Anshal.
+- RTR: 2027 timeline to be verified by Anshal. Payments Canada says RTR launched on 9 November 2026, with onboarding through 2027.
+- Under RTR, will acquirers (e.g. Square, Stripe) pay merchants in real time, or still batch payouts? The card network settlement hop between issuer and acquirer may still run on its own schedule.
