@@ -4,11 +4,11 @@ Example transaction: $5.00 contactless Visa tap at a café. Issuer: Wealthsimple
 
 ## Diagram
 
-### Authorization
-
 ```mermaid
 %%{init: {"flowchart": {"wrappingWidth": 400}}}%%
 flowchart LR
+    subgraph phase["AUTHORIZATION"]
+    direction LR
     subgraph s1["Card"]
         direction TB
         d1["<b>Data sent</b><br/>• Amount $5.00 from the POS<br/>• PAN (Primary Account Number)<br/>• Expiry date<br/>• Cryptogram (one-time code)<br/>• ATC (Application Transaction<br/>&nbsp;&nbsp;Counter)<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"] ~~~ f1["<b>Failure points</b><br/>• Card not read<br/>• Expired card<br/>• Over contactless limit (PIN<br/>&nbsp;&nbsp;needed)<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;<br/>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]
@@ -39,11 +39,13 @@ flowchart LR
     end
     s8["Terminal"]
     s1 --> s2 --> s3 --> s4 --> s5 --> s6 --> s7 --> s8
+    end
     classDef step fill:#eef2fa,stroke:#1f2d5c,stroke-width:2px,color:#1f2d5c,font-weight:bold
     classDef endnode fill:#1f2d5c,stroke:#1f2d5c,color:#fff,font-weight:bold
     classDef data fill:#ffffff,stroke:#3b6fd4,color:#1f2d5c,text-align:left
     classDef fail fill:#fde2e2,stroke:#d93636,color:#8a1c1c,text-align:left
     class s1,s2,s3,s4,s5,s6,s7 step
+    style phase fill:#ffffff,stroke:#1f2d5c,stroke-width:2px,color:#1f2d5c,font-weight:bold
     class s8 endnode
     class d1,d2,d3,d4,d5,d6,d7 data
     class f1,f2,f3,f4,f5,f6,f7 fail
