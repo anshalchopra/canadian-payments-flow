@@ -26,7 +26,7 @@ This is piece 1 of Anshal's BSA portfolio. An equal goal is mastering BSA craft.
 
 ## Simulation
 - The user is Anshal, as observer.
-- Synthetic data only: thousands of merchants, millions of cardholder personas.
+- Synthetic data only: 25–30 merchants and approximately 1,000 cardholders.
 - Scope covers Visa/Mastercard and Interac.
 - Fully fake system that mimics real structures (ISO 8583-style fields, real card number patterns).
 

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-@project.md
+@PAYMENT_FLOW.MD
 
 ## How Claude works in this repo
 
