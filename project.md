@@ -19,11 +19,6 @@ This is piece 1 of Anshal's BSA portfolio. An equal goal is mastering BSA craft.
 - Functional requirements are listed in the PRD, broken into stories. Story acceptance criteria become UAT cases, with traceability links.
 - The PRD also holds non-functional requirements.
 
-## Documentation standards
-- Polished business tone. Concise and clear; no vague wording.
-- Audience: practitioners experienced in banking, finance and payments. Do not explain basics in the main docs; definitions go in the glossary.
-- Documents follow a consistent, well-organised structure.
-
 ## Simulation
 - The user is Anshal, as observer.
 - Synthetic data only: thousands of merchants, millions of cardholder personas.
