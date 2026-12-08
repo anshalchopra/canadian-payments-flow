@@ -2,37 +2,39 @@
 
 ## Purpose
 
-Understand the Canadian payment flow systems and map parallels to the RTR (Real-Time Rail) system. RTR is the new system by Payments Canada that enables these phases to be done in real time, so there are no more delays in transactions. It is account-to-account.
+Map the Canadian card payment flow end to end and compare it with Payments Canada's Real-Time Rail (RTR), using the same purchase as the reference case.
 
-The project is essentially the card flow vs the RTR flow for the same purchase: how the flow has worked up to now, and how it is going to work from 2027 onwards. Both flows will be mapped. Through that comparison, understand what RTR is, its challenges, its opportunities, and more.
+- **Card flow (current state):** authorization, clearing, settlement and funding, as the flow has operated to date.
+- **RTR flow (future state):** RTR is Payments Canada's real-time, account-to-account payment system, in which clearing and settlement occur in real time. Bank adoption runs through 2027.
 
-A lot will change under RTR, including the stages at which fraud analytics takes place and the amount of data being sent. Fraud is out of scope; this is noted only as context.
+Both flows will be mapped. The comparison is intended to establish what RTR is and to identify its challenges and opportunities.
+
+RTR will change several aspects of the flow, including the stages at which fraud analytics occur and the volume of data exchanged. Fraud is out of scope; it is noted here for context only.
 
 ## In scope
 
-- Create a lightweight web application that generates synthetic data acting as transactions from a wide set of merchants, which goes through the entire payment flow.
-- Start with the functional requirements and build the entire back end with data models.
-- Scale from a few thousand transactions to a million transactions.
-- Map how the system in a real bank would work: what data comes in from vendors, merchants and networks.
-- Make a complete flow map of the entire journey, from the consumer's purchase to the bank being paid for issuing the card and settling all its dues.
-- The synthetic data should reflect the true nature of real data and follow the ISO standards the industry uses (ISO 8583-style).
-- Make sure proper security and regulations are respected.
-- Mirror how it would work in a real bank.
+- **Simulation:** a lightweight web application that generates synthetic transactions from a broad merchant base and processes them through the full payment flow.
+- **Build approach:** functional requirements first, followed by the full back end and its data models.
+- **Volume:** scale from several thousand to one million transactions.
+- **Data inputs:** the data a bank receives from vendors, merchants and networks, modelled on a real bank's systems.
+- **End-to-end coverage:** from the consumer purchase through to the issuer being paid and all obligations being settled.
+- **Data fidelity:** synthetic data that reflects the characteristics of production data and follows ISO 8583-style message standards.
+- **Security and regulation:** applicable security and regulatory requirements are respected throughout.
 
 ## Out of scope
 
-For now, all branches, such as:
+The following branches are excluded for now:
 
-- Fraudulent transaction detection
-- AML
-- Analytics on these payments
+- Fraud detection
+- Anti-money laundering (AML)
+- Payment analytics
 
 ## Assumptions
 
-None as of now.
+None at this stage.
 
-## Open questions and notes
+## Open questions
 
-- Where refunds, reversals and chargebacks live: undecided.
-- RTR: 2027 timeline to be verified by Anshal. Payments Canada says RTR launched on 9 November 2026, with onboarding through 2027.
-- Under RTR, will acquirers (e.g. Square, Stripe) pay merchants in real time, or still batch payouts? The card network settlement hop between issuer and acquirer may still run on its own schedule.
+- **Refunds, reversals and chargebacks:** placement undecided.
+- **RTR timeline:** to be verified by Anshal. Payments Canada states RTR launched on 9 November 2026, with onboarding through 2027.
+- **Merchant funding under RTR:** will acquirers (e.g. Square, Stripe) fund merchants in real time or continue batch payouts? The card network settlement leg between issuer and acquirer may remain on its own schedule.
