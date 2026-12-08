@@ -51,7 +51,6 @@ Trace a Canadian card payment end to end, from the card tap at the merchant to t
 - Anti-money laundering (AML).
 - Payment analytics.
 - Risk and product recommendations.
-- Real-Time Rail (RTR).
 
 Fraud, AML, risk and product recommendations are candidate later branches, to be considered only once the core flow is solid.
 
